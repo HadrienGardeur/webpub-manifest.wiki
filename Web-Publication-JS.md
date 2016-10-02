@@ -1,0 +1,11 @@
+In addition to the Web Publication Manifest, a standard JS library could be used across the Web whenever a Web Publication is published.
+
+This Web Publication JS could provide several enhancements to these publications:
+
+1. **Offline Support:** the JS would extract the list of resources in both `spine` and `resources` and precache them when the Service Worker is installed.
+2. **Web App Manifest:** we could also use a Service Worker to generate and serve a Web App Manifest created based on information extracted from the Web Publication Manifest.
+3. **Navigation:** in order to navigate between spine items, the JS could provide additional navigation for the publication (next, previous, ToC). We would need to find a way to balance things out between navigation embedded in the publication itself (for instance using `<nav>` in HTML) and navigation provided by the manifest. Ideally, the browser would provide APIs to customize the reading experience.
+4. **Reader Mode**: we could also trigger the browser's reader mode (if available) or mimic a reader mode (make the text comfortable to read, provide the ability to switch between different fonts, night mode and adapt the size of the font).
+5. **Paginated View:** paginating content is often tricky, but it's a frequent request from both users and authors/publishers. We could either trigger this behavior using APIs exposed by the browser or by paginating the content ourselves and adding controls on top of it to navigate between pages.
+
+This list is not exhaustive of course, and ideally, everything should be configurable (not all features need to be active for every publication out there) and only triggered when the browser can't/won't handle things on its own.

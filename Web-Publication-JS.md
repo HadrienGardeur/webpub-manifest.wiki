@@ -8,5 +8,6 @@ This Web Publication JS could provide several enhancements to these publications
 4. **Reader Mode**: we could also trigger the browser's reader mode (if available) or mimic a reader mode (make the text comfortable to read, provide the ability to switch between different fonts, night mode and adapt the size of the font).
 5. **Paginated View:** paginating content is often tricky, but it's a frequent request from both users and authors/publishers. We could either trigger this behavior using APIs exposed by the browser or by paginating the content ourselves and adding controls on top of it to navigate between pages.
 6. **Package the Publication:** the JS itself could also be responsible for packaging the publication and providing the package as an output.
+7. **Last Reading Position:** while reading a publication, it's useful to remember the last reading position. This way, the next time that the publication is opened, the JS could redirect the user to that position (or at least to the right resource at a minimum).
 
 This list is not exhaustive of course, and ideally, everything should be configurable (not all features need to be active for every publication out there) and only triggered when the browser can't/won't handle things on its own.
